@@ -1,0 +1,5 @@
+node echo-args.js "hello world" "x y z"
+
+
+ARG:hello world
+ARG:x y z
